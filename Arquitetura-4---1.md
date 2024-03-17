@@ -1,4 +1,4 @@
-# Arquivos de imagens PCX
+# Especificação do Projeto baseado nos modelos UML das visões da Arquitetura 4+1:
 
 ## 1) Cenários de Negócio - Diagrama de Casos de Uso + Estórias do Usuário
  Colocar aqui 1
