@@ -11,22 +11,22 @@ Colocar aqui 2
  Colocar aqui 2
 
 # 3) Visão de Processos
-##Diagrama de Sequencia
+## Diagrama de Sequencia
  Colocar aqui 3
 
-##Diagrama de Comunicação
+## Diagrama de Comunicação
  Colocar aqui 3
 
-##Diagrama de Atividades
+## Diagrama de Atividades
  Colocar aqui 3
 
 # 4)Visão de Desenvolvimento
-##Diagrama de Pacotes 
+## Diagrama de Pacotes 
 Colocar aqui 4
 
-##Diagrama de COmponentes
+## Diagrama de COmponentes
  Colocar aqui 4
 
 # 5) Visão Física
-##Diagrama de Deployment
+## Diagrama de Deployment
  Colocar aqui 5
