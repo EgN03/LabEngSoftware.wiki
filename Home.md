@@ -1,6 +1,9 @@
-Bem-vindo ao projeto, EcoLogic Performance Premium! 
+## Bem-vindo ao projeto, EcoLogic Performance Premium! 
 
-# Grupo: 
-### Enrique Granado Novaes - 10276914
-### Gabriel Santos de Oliveira Arruda - 10388025
-### Paulo Henrique Camargo - 10389453
+**HOME**
+* [HOME](https://github.com/EgN03/LabEngSoftware/wiki)
+
+**MEMBROS DO GRUPO**
+* [ENRIQUE GRANADO NOVAES](https://github.com/EgN03/LabEngSoftware/wiki#enrique-granado-novaes---10276914)
+* [GABRIEL SANTOS DE OLIVEIRA ARRUDA](https://github.com/EgN03/LabEngSoftware/wiki#gabriel-santos-de-oliveira-arruda---10388025)
+* [PAULO HENRIQUE CAMARGO](https://github.com/EgN03/LabEngSoftware/wiki#paulo-henrique-camargo---10389453)
